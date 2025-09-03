@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+84
+'Buenas tardes en este programa podra calcular la altura de un triangulo rectangulo'
+4
+1
+24
+'Digite los dos catetos'
+5
+1
+3
+a,b
+6
+1
+1
+a
+15
+(a^2+b^2)^(1/2)
+4
+1
+85
+'La altura del triangulo rectangulo a apartir de los catetetos suministrados es '  ,a
+1
